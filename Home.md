@@ -39,9 +39,9 @@ SHA256 `a2a9ced9b50e3e6a27bbd77fcf13105e6956bc4859c0e74c7b85835ae9387bed`
 **Addons**
 * [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160DB2B7A6680480E64F0845512D203A575F807831FAF9A652AAEF0988F876C`  
 
-**Fonts**
-* [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
+**Fonts and Icons**
 * Roboto Flex, Roboto Condensed by [Google Fonts](https://fonts.google.com/?query=Roboto)  
+* [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
 * [Easy Weather Icons](https://github.com/boxbot6/easy-weather-icons-font), [QWeather Icons](https://github.com/qwd/Icons), [Weather Icons](https://erikflowers.github.io/weather-icons/), [Weather Underground Icons](https://github.com/manifestinteractive/weather-underground-icons)
 
 **Code & Techniques**
