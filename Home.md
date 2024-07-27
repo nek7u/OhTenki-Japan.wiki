@@ -20,7 +20,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 
-## Download
+## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.11 MB, GitHub.com)  
 SHA256 `a2a9ced9b50e3e6a27bbd77fcf13105e6956bc4859c0e74c7b85835ae9387bed`  
@@ -30,14 +30,14 @@ SHA256 `a2a9ced9b50e3e6a27bbd77fcf13105e6956bc4859c0e74c7b85835ae9387bed`
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
-## Changelog  
+## 更新履歴  
 * 2024-07-27 (YYYY-MM-DD)  
   * Initial Release.  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 
-## Acknowledgments
+## 謝辞
 
 **App**
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
