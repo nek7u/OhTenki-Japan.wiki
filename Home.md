@@ -37,7 +37,7 @@ SHA256 `0bd6f6e2f92ec75655309e3c3d359f30caf0c3caaec7da211d80c26e93a54408`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 
-## クレジット
+## アプリやデータ
 
 **App**
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
