@@ -41,9 +41,16 @@ SHA256 `a2a9ced9b50e3e6a27bbd77fcf13105e6956bc4859c0e74c7b85835ae9387bed`
 
 **Fonts**
 * [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
+* Roboto Flex, Roboto Condensed by [Google Fonts](https://fonts.google.com/?query=Roboto)  
+* [Easy Weather Icons](https://github.com/boxbot6/easy-weather-icons-font), [QWeather Icons](https://github.com/qwd/Icons), [Weather Icons](https://erikflowers.github.io/weather-icons/), [Weather Underground Icons](https://github.com/manifestinteractive/weather-underground-icons)
 
 **Code & Techniques**
 * [Advanced custom skin context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)
 * [#CURRENTSECTION# as a variable](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
+* Easing math functions by [https://easings.net](https://easings.net)  
+
+**Weather Data and Images**  
+* Weather data by [weather.com](https://weather.com/)  
+* Weather images by [tenki.jp](https://tenki.jp/), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [Japan Meteorological Agency](https://www.data.jma.go.jp/obd/stats/data/mdrr/)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
