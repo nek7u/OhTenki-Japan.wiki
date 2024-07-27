@@ -47,13 +47,11 @@ SHA256 `042bdb8b6ae991d480e0f05234f1d94fbea5e6aab3ac0b5b2804ea2660fa804e`
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720) by [jsmorley](https://github.com/jsmorley) and [TheAzack9](https://github.com/TheAzack9)  
 * [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
 
-**Library**
+**Addons & Libraries**
+* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160DB2B7A6680480E64F0845512D203A575F807831FAF9A652AAEF0988F876C`  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 
-**Addons**
-* [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160DB2B7A6680480E64F0845512D203A575F807831FAF9A652AAEF0988F876C`  
-
-**Fonts and Icons**
+**Fonts & Icons**
 * Roboto Flex, Roboto Condensed by [Google Fonts](https://fonts.google.com/?query=Roboto)  
 * [tabler Icons](https://github.com/tabler/tabler-icons) by [Paweł Kuna](https://github.com/codecalm)
 * [Easy Weather Icons](https://github.com/boxbot6/easy-weather-icons-font), [QWeather Icons](https://github.com/qwd/Icons), [Weather Icons](https://erikflowers.github.io/weather-icons/), [Weather Underground Icons](https://github.com/manifestinteractive/weather-underground-icons)
@@ -63,7 +61,7 @@ SHA256 `042bdb8b6ae991d480e0f05234f1d94fbea5e6aab3ac0b5b2804ea2660fa804e`
 * [#CURRENTSECTION# as a variable](https://forum.rainmeter.net/viewtopic.php?t=37787) by [Active Colors](https://www.deviantart.com/activecolors)  
 * Easing math functions by [https://easings.net](https://easings.net)  
 
-**Weather Data and Images**  
+**Weather Data & Images**  
 * Weather data by [weather.com](https://weather.com/)  
 * Weather images by [tenki.jp](https://tenki.jp/), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [Japan Meteorological Agency](https://www.data.jma.go.jp/obd/stats/data/mdrr/)  
 
