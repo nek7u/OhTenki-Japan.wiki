@@ -2,9 +2,20 @@
 
 <p><br></p>
 
-## OhTenki Japan
+## OhTenki Japan -  お天気スキン
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)  
-A Rainmeter skin for Microsoft Windows desktop. A Weather skin for people living in Japan.  
+A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in JAPAN.  
+[Rainmeter](https://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
+
+> ## Rainmeterとは  
+<!-- What is a Rainmeter? -->
+Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
+時計やリソースモニターなどデスクトップに常時表示することができます。 
+
+> ## OhTenki Japanとは  
+<!-- What is a OhTenki Japan? -->
+[Rainmeter](https://www.rainmeter.net/) 用のお天気スキン。  
+デスクトップに週間天気や雨雲レーダーなどを表示します。
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
@@ -13,6 +24,9 @@ A Rainmeter skin for Microsoft Windows desktop. A Weather skin for people living
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.11 MB, GitHub.com)  
 SHA256 `a2a9ced9b50e3e6a27bbd77fcf13105e6956bc4859c0e74c7b85835ae9387bed`  
+
+> 📍 デフォルトのスキン インストール場所  
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
