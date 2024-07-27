@@ -3,7 +3,7 @@
 <p><br></p>
 
 ## OhTenki Japan -  お天気スキン
-![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/ohtenki-japan_preview.gif)  
 A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in JAPAN.  
 [Rainmeter](https://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
 
