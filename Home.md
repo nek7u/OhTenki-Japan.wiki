@@ -3,8 +3,8 @@
 <p><br></p>
 
 ## OhTenki Japan
-![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)
-
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)  
+A Rainmeter skin for Microsoft Windows desktop. A Weather skin for people living in Japan.  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
