@@ -12,9 +12,9 @@
 
 ## Rainmeter インストールと設定
 
-> Rainmeterとは  
+> **Rainmeterとは**  
 
-> 高解像度ディルプレイ向け Rainmeterの設定
+> **高解像度ディルプレイ向け Rainmeterの設定**
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
@@ -22,15 +22,15 @@
 
 ## スキンのインストール
 
-> スキンとは  
+> **スキンとは**  
 
-> スキンのアンインストール  
+> **スキンのアンインストール**  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## スキンの読み込み
 
-> スキンの閉じ方  
+> **スキンの閉じ方**  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
@@ -49,7 +49,7 @@
 
 ## 設定
 
-> メニューの開き方  
+> **メニューの開き方**  
 
 1. スキンの上にマウス カーソルを乗せ、マウスで**右クリック**すると、メニューが開きます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/skin_right-click1.png)  
@@ -59,7 +59,7 @@
 
 <p><br /></p>
 
-> 地点の設定  
+> **地点の設定**  
 
 ある場所の天気を表示するには地点（緯度・経度）の設定をしてください。
 
@@ -98,9 +98,9 @@
 
 ## 使い方
 
-> お天気アイコン  
+> **お天気アイコン**  
 
-> お天気ビューアー  
+> **お天気ビューアー**  
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
