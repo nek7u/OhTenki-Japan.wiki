@@ -63,17 +63,17 @@
 
 ある場所の天気を表示するには地点（緯度・経度）の設定をしてください。
 
-1. スキンをマウスで右クリックし、メニューから 登録地 を左クリック  
+1. スキンを右クリックし、メニューから 登録地 を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
 
 2. Google マップを開く を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location2.png)  
 
 3. WebブラウザでGoogle マップが開かれるので、天気を表示したい場所に移動します。  
-マウスで右クリックしメニューから緯度・経度を左クリックします。  
+右クリックしメニューから緯度・経度を左クリックします。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location4.png)  
 
-4. スキンをマウスで右クリックし、メニューから 登録地 を左クリック    
+4. スキンを右クリックし、メニューから 登録地 を左クリック    
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
 
 5. 登録地の編集 を左クリック    
@@ -83,7 +83,7 @@
 緯度・経緯を貼り付け、ファイルを上書き保存します。    
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location5.png)  
 
-7. スキンをマウスで右クリックし、メニューから 登録地 を左クリック  
+7. スキンを右クリックし、メニューから 登録地 を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
 
 8. メニューから新しく登録した場所を左クリック  
