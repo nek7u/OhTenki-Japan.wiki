@@ -64,7 +64,7 @@
 
 > **メニューの開き方**  
 
-1. スキンの上にマウス カーソルを乗せ、マウスで**右クリック**すると、メニューが開きます  
+1. スキンの上にマウス カーソルを合わせ、マウスで**右クリック**すると、メニューが開きます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/skin_right-click1.png)  
 
 2. サブメニューを開くにはマウスで**左クリック**します  
@@ -102,7 +102,7 @@
 8. メニューから新しく登録した場所を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location6.png)  
 
-9. スキンの天気アイコンにマウス カーソルを乗せ、ツールチップを表示します。  
+9. スキンの天気アイコンにマウス カーソルを合わせ、ツールチップを表示します。  
 場所を確認します。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location7.png)  
 
