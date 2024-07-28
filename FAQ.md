@@ -1,0 +1,77 @@
+![Windows](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-windows10-11.svg) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-rainmeter45gt.svg)](https://www.rainmeter.net/) ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-scalableskin.svg)
+
+<p><br></p>
+
+
+## 基本的なこと
+**Q. Rainmeterとは何ですか？**  
+**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソース ソフトウェアです。 [Rainmeter.net](https://www.rainmeter.net/)  
+
+<p><br></p>
+
+**Q. スキンとは何ですか？**  
+**A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれらを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキスト エディターで手軽に製作できます。
+
+<p><br></p>
+
+**Q. Rainmeterのスキンをインストールすると、パソコンに負荷がかかりませんか？**  
+**A.** インストールするスキン次第です。一般的にCPU使用率が高いのは**オーディオ ビジュアライザー**スキンです。**アニメーション**効果を多く使ったスキンも負荷が高いでしょう。スキン自体はそれほど知識がなくても製作・配布できることから、製作者の技量によるところも大きいです。  
+OhTenki Japanスキンはパソコンへの負荷をできるだけ低くするように工夫してあり、一度試してみる価値はあると思います。  
+
+<p><br></p>
+
+**Q. Rainmeterはどこでダウンロードできますか？**  
+**A.** [Rainmeter.net](https://www.rainmeter.net/) からダウンロードしてください。  
+
+<p><br></p>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
+
+## OhTenki Japanについて
+
+**Q. OhTenki Japanとは何ですか？**  
+**A.** **週間天気** **雨雲レーダー**や**天気図**などをデスクトップに表示するための[Rainmeter](https://www.rainmeter.net/)用スキンです  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)  
+
+<details><summary>スキンの種類</summary>
+
+<p><br></p>
+
+|プレビュー|名前|機能|更新|
+|:-|:-|:-|:-|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />マウスホイールで日付切り替え<br />日付ダブルクリックで現在に戻す|20分|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />マウスホイールで時間切り替え<br />時間ダブルクリックで現在に戻す|15分|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />マウスホイールで画像切り替え<br />ダブルクリックで拡大・縮小|15分|
+
+</details>
+
+<p><br></p>
+
+**Q. OhTenki Japanはどこでダウンロードできますか？**  
+**A.** [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin)からダウンロードしてください [![GitHub release](https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github)](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
+
+<p><br></p>
+
+**Q. OhTenki Japanはどこにインストールされますか？**  
+**A.** デフォルトのインストール場所は `C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`  
+
+<p><br></p>
+
+**Q. 天気はどこのデータを利用していますか？**  
+**A.**  お天気アイコン（週間天気・1時間ごとの天気・現在の天気）は [Weather.com](https://weather.com/ja-JP/weather/today/)  
+お天気ビューアー（天気図・雨雲レーダーなど）は [tenki.jp](https://tenki.jp/), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [気象庁](https://www.jma.go.jp/)  
+
+<p><br></p>
+
+
+<p><br></p>
+
+
+<p><br></p>
+
+
+<p><br></p>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
+
