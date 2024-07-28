@@ -51,12 +51,48 @@
 
 > メニューの開き方  
 
-スキンの上にマウス カーソルを乗せ、マウスで**右クリック**すると、メニューが開きます  
+1. スキンの上にマウス カーソルを乗せ、マウスで**右クリック**すると、メニューが開きます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/skin_right-click1.png)  
-サブメニューを開くにはマウスで**左クリック**します  
+
+2. サブメニューを開くにはマウスで**左クリック**します  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/skin_right-click2.png)  
 
+<p><br /></p>
+
 > 地点の設定  
+
+ある場所の天気を表示するには地点（緯度・経度）の設定をしてください。
+
+1. スキンをマウスで右クリックし、メニューから 登録地 を左クリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
+
+2. Google マップを開く を左クリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location2.png)  
+
+3. WebブラウザでGoogle マップが開かれるので、天気を表示したい場所を表示します。  
+マウスで右クリックしメニューから緯度・経度を左クリックします。  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location4.png)  
+
+4. スキンをマウスで右クリックし、メニューから 登録地 を左クリック    
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
+
+5. 登録地の編集 を左クリック    
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location3.png)  
+
+6. テキスト エディタが開かれるので、場所の名前を入力します。  
+緯度・経緯を貼り付け、ファイルを上書き保存します。    
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location5.png)  
+
+7. スキンをマウスで右クリックし、メニューから 登録地 を左クリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
+
+8. メニューから新しく登録した場所を左クリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location6.png)  
+
+9. スキンの天気アイコンにマウス カーソルを乗せ、ツールチップを表示します。  
+場所を確認します。  
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location7.png)  
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
