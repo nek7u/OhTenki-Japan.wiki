@@ -31,8 +31,10 @@ SHA256 `0bd6f6e2f92ec75655309e3c3d359f30caf0c3caaec7da211d80c26e93a54408`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
+* 2024-07-28 (YYYY-MM-DD)  
+  * アイコン: フォント サイズが正しく適用されない問題を修正
 * 2024-07-27 (YYYY-MM-DD)  
-  * Initial Release.  
+  * 初回リリース  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
