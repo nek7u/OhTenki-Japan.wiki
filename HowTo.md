@@ -24,7 +24,16 @@
 
 > **スキンとは**  
 
+スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれらをスキンと呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキスト エディターで手軽に製作できます。
+
+> **スキンのインストール**  
+
+
 > **スキンのアンインストール**  
+
+スキンは通常 `C:\Users\%USERNAME%\Documents\Rainmeter\Skins\` にインストールされます。  
+スキンをアンインストールするにはファイル エクスプローラーで フォルダを削除してください。  
+例: `C:\Users\%USERNAME%\Documents\Rainmeter\Skins\OhTenki Japan`  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
