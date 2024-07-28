@@ -1,3 +1,15 @@
+* [Rainmeter インストールと設定](#rainmeter-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A8%E8%A8%AD%E5%AE%9A)  
+* スキンのインストール  
+* スキンの読み込み  
+* スキンの種類  
+* 設定  
+* 使い方
+
+
+
+
+<p><br></p>
+
 ## Rainmeter インストールと設定
 
 > Rainmeterとは  
@@ -27,7 +39,7 @@
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 
-## スキンの設定
+## 設定
 
 > メニューの開き方  
 
@@ -36,7 +48,7 @@
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
-## スキンの使い方
+## 使い方
 
 > お天気アイコン  
 
