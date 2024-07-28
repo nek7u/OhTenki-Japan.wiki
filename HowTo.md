@@ -93,6 +93,7 @@
 場所を確認します。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location7.png)  
 
+💡 お天気アイコン Daily, お天気アイコン Hourly, お天気アイコン Now それぞれ上記 `7.`-`9.` を実行してください。  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
