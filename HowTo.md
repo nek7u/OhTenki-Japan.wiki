@@ -69,7 +69,7 @@
 2. Google マップを開く を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location2.png)  
 
-3. WebブラウザでGoogle マップが開かれるので、天気を表示したい場所を表示します。  
+3. WebブラウザでGoogle マップが開かれるので、天気を表示したい場所に移動します。  
 マウスで右クリックしメニューから緯度・経度を左クリックします。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location4.png)  
 
