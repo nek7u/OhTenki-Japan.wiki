@@ -64,7 +64,7 @@
 
 > **メニューを開く**  
 
-1. スキンの上にマウス カーソルを合わせ、マウスで**右クリック**すると、メニューが開きます  
+1. スキンの上にマウス カーソルを合わせ、マウスで**右クリック**するとメニューが開きます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/skin_right-click1.png)  
 
 2. サブメニューを開くにはマウスで**左クリック**します  
