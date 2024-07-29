@@ -75,3 +75,30 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
+## トラブルシューティング
+
+**Q. 天気が表示されません。**  
+**A.** インターネット接続環境に問題が無いか確認してください。  
+
+<p><br></p>
+
+**Q. スキンに何も表示されません。**  
+**A.** Windowsのユーザー名に**日本語**などのマルチバイト文字を使っているとスキンが正しく機能しません。Rainmeterをポータブル版でインストールしてみてください。 例 `C:\Apps\Rainmeter`  
+
+<p><br></p>
+
+**Q. お天気ビューアーに画像が反映されません**  
+**A.** お天気ビューアーの画像は15分毎（初期設定）にダウンロードしたものをデスクトップに表示しています。選択した画像は次回ダウンロード時に反映されますが、すぐに表示したい場合はスキンを右クリックしメニューから**スキンを再読み込み**を左クリックしてください。  
+
+<p><br></p>
+
+**Q. `登録地の編集` `ブックマークの編集` をクリックしてもテキスト エディター が起動しない**  
+**A.** デスクトップ右下の<img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/rainmeter.svg" width="24" />アイコンをクリックし、Rainmeterの管理 ウィンドウで`設定`タブを選択してください。  
+次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
+<details><summary>参考画像</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/text_editor_settings.png)  
+</details>
+
+<p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
+
