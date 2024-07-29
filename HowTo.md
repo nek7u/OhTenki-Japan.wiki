@@ -117,7 +117,7 @@
 プレビュー|設定
 :-|:-
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/num_panels.png)|メニュー > 設定 > パネルの表示数 `1`
-![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles1.png)|メニュー > スタイル > テーマ > ライト
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles1.png)|メニュー > スタイル > テーマ > ライト テキスト
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles2.png)|メニュー > スタイル > テーマ > Black Perl<br />メニュー > スタイル > パネル > パネルの角丸 `32`
 
 
