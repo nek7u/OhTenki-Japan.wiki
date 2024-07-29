@@ -114,6 +114,8 @@
 
 > **お天気アイコン**  
 
+<p><br /></p>
+
 プレビュー|設定
 :-|:-
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/num_panels.png)|メニュー > 設定 > パネルの表示数 `1`
