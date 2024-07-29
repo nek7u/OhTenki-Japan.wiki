@@ -98,6 +98,8 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
 <details><summary>参考画像</summary>
 
+<br />
+
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/text_editor_settings.png)  
 </details>
 
