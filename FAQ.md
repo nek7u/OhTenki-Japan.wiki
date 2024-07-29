@@ -65,14 +65,19 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 <p><br></p>
 
+**Q. フォントを初期設定に戻したい**  
+**A.** お天気アイコンのフォント初期設定は次の通りです。  
+ラベル|フォント|サイズ|太さ
+:-|:-|:-:|:-:
+日付や時刻 (Daily, Now)|Yu Gothic Medium|12|600
+日付や時刻 (Hourly)|Roboto Flex|12|600
+気温|Roboto Flex|11|500
+体感温度|Roboto Flex|11|500
+降水確率|Roboto Flex|11|500
+風向・風速|Roboto Flex|11|500
 
-<p><br></p>
-
-
-<p><br></p>
-
-
-<p><br></p>
+アイコン > アイコンのデザイン > タイプ1  
+アイコン > アイコンのサイズ > 24  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
@@ -104,21 +109,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/text_editor_settings.png)  
 </details>
 
-<p><br></p>
 
-**Q. フォントを初期設定に戻したい**  
-**A.** お天気アイコンのフォント初期設定は次の通りです。  
-ラベル|フォント|サイズ|太さ
-:-|:-|:-:|:-:
-日付や時刻 (Daily, Now)|Yu Gothic Medium|12|600
-日付や時刻 (Hourly)|Roboto Flex|12|600
-気温|Roboto Flex|11|500
-体感温度|Roboto Flex|11|500
-降水確率|Roboto Flex|11|500
-風向・風速|Roboto Flex|11|500
-
-アイコン > アイコンのデザイン > タイプ1  
-アイコン > アイコンのサイズ > 24  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
