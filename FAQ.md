@@ -151,7 +151,13 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/text_editor_settings.png)  
 </details>
 
+<p><br></p>
 
+**Q. お天気アイコン Daily, Hourlyでスクロールが遅い・できない**  
+**A.** オーディオビジュアライザーなど負荷の高いRainmeterのスキンを利用している場合は、それらのスキンを一時的に終了した状態で試してください。  
+それでも改善されない場合は次も試してみてください。  
+* メニュー > 設定 > パネルの表示数 を減らす  
+* メニュー > スタイル > テキストの影 なし  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
