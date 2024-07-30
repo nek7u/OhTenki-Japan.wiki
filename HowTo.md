@@ -124,6 +124,18 @@
 
 > **お天気ビューアー**  
 
+<p><br /></p>
+
+> **Color Tool**  
+
+お天気アイコン > メニュー > スタイル > 背景の色 から Color Tool を起動します。  
+カラースウォッチから色を選ぶだけでなく、色を混ぜて好みの色を生成することもできます。  
+
+<details><summary>参考画像</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/color_tool1.png)
+
+</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
