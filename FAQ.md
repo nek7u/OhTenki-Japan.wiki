@@ -59,9 +59,46 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 <p><br></p>
 
+**Q. 地域や地点はどうやって設定しますか？**  
+**A.** お天気アイコンを右クリックし、**登録地**を左クリック、**登録地の編集**を左クリックします。詳しくは [地点の設定](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A) を参照してください  
+
+<p><br></p>
+
+**Q. 郵便番号や市区町村や地名で天気予報の場所を登録できますか？**  
+**A.** できません。緯度・経度の座標（例 34.4577,136.7233）のみ対応してます。  
+
+<p><br></p>
+
 **Q. 天気はどこのデータを利用していますか？**  
 **A.**  お天気アイコン（週間天気・1時間ごとの天気・現在の天気）は [Weather.com](https://weather.com/ja-JP/weather/today/)  
 お天気ビューアー（天気図・雨雲レーダーなど）は [tenki.jp](https://tenki.jp/), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [気象庁](https://www.jma.go.jp/)  
+
+<p><br></p>
+
+**Q. お天気アイコンに表示されるデータ(weather.com)の単位について教えてください**  
+**A.** 以下を参考にしてください  
+|データ|単位|Units of Measure|
+|:-:|:-:|:-:|
+|気温|°C|°C (Degrees Celsius)|
+|風速|m/s|m/s (Meters per second)|
+|降水量|mm|mm (Millimeters)|
+|降雪量|cm|cm (Centimeters)|
+|気圧|mbar*|mbar (Millibars)|
+|視程|km|km (Kilometers)|
+
+*: お天気アイコンでは`hPa（ヘクトパスカル）`として表示しています（1mbar＝1hPa）  
+
+|区分|時間|
+|:-:|:-:|
+|日中 (day)|07:00-19:00|
+|夜 (night)|19:00-07:00|
+
+<details><summary>参考 気象庁 時間帯別の表現・呼び方</summary>
+
+<br>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/jma_time_seg.png)
+</details>
 
 <p><br></p>
 
@@ -76,8 +113,8 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 降水確率|Roboto Flex|11|500
 風向・風速|Roboto Flex|11|500
 
-アイコン > アイコンのデザイン > タイプ1  
-アイコン > アイコンのサイズ > 24  
+アイコン > アイコンのデザイン > **タイプ1**  
+アイコン > アイコンのサイズ > **24**  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
@@ -98,7 +135,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 <p><br></p>
 
-**Q. `登録地の編集` `ブックマークの編集` をクリックしてもテキスト エディター が起動しない**  
+**Q. 登録地の編集 ブックマークの編集 をクリックしてもテキスト エディター が起動しない**  
 **A.** デスクトップ右下の<img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/rainmeter.svg" 
  width="16" alt="Rainmeter" />アイコンをクリックし、Rainmeterの管理 ウィンドウで**設定**タブを選択してください。  
 次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
