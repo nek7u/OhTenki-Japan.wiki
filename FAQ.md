@@ -92,7 +92,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 |視程|km|km (Kilometers)|
 
 **気圧**: お天気アイコンでは`hPa`（ヘクトパスカル）として表示しています（1mbar＝1hPa）  
-**雲量**: 分かりやすくするため、Cloud Coverの訳語として雲量とし表記していますが、日本の気象用語の雲量と意味が違うことをご留意ください。[雲量](https://ja.wikipedia.org/wiki/%E9%9B%B2%E9%87%8F) - Wikipedia  
+**雲量**: 分かりやすくするため、Cloud Coverの訳語として雲量とし表記していますが、日本における用語の雲量と意味が違う点にご注意ください。[雲量](https://ja.wikipedia.org/wiki/%E9%9B%B2%E9%87%8F) - Wikipedia  
 
 |区分|時間|
 |:-:|:-:|
