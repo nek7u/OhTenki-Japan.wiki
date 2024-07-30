@@ -136,8 +136,8 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 <p><br></p>
 
 **Q. 登録地の編集 ブックマークの編集 をクリックしてもテキスト エディター が起動しない**  
-**A.** デスクトップ右下の<img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/rainmeter.svg" 
- width="16" alt="Rainmeter" />アイコンをクリックし、Rainmeterの管理 ウィンドウで**設定**タブを選択してください。  
+**A.** デスクトップ右下のRainmeter アイコン <img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/rainmeter.svg" 
+ width="16" alt="Rainmeter" /> をクリックし、Rainmeterの管理 ウィンドウで**設定**タブを選択してください。  
 次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
 <details><summary>参考画像</summary>
 
