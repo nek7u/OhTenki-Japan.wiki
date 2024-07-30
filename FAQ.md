@@ -88,10 +88,11 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 |風速|m/s|m/s (Meters per second)|
 |降水量|mm|mm (Millimeters)|
 |降雪量|cm|cm (Centimeters)|
-|気圧|mbar*|mbar (Millibars)|
+|気圧|mbar|mbar (Millibars)|
 |視程|km|km (Kilometers)|
 
-*: お天気アイコンでは`hPa（ヘクトパスカル）`として表示しています（1mbar＝1hPa）  
+**気圧**: お天気アイコンでは`hPa`（ヘクトパスカル）として表示しています（1mbar＝1hPa）  
+**雲量**: 分かりやすくするため、Cloud Coverの訳語として雲量とし表記していますが、日本の気象用語の雲量と意味が違うことをご留意ください。[雲量](https://ja.wikipedia.org/wiki/%E9%9B%B2%E9%87%8F) - Wikipedia  
 
 |区分|時間|
 |:-:|:-:|
