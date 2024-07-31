@@ -118,6 +118,9 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/num_panels.png)|メニュー > 設定 > パネルの表示数 `1`
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles1.png)|メニュー > スタイル > テーマ > ライト テキスト
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles2.png)|メニュー > スタイル > テーマ > Black Perl<br />メニュー > スタイル > パネル > パネルの角丸 `32`
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/styles3.png)|メニュー > スタイル > パネル > パネルの横幅 `100`
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/label_format1.png)|メニュー > 日付や時刻 > 表示形式 > Wed
+
 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
