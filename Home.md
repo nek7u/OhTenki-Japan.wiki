@@ -23,7 +23,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.11 MB, GitHub.com)  
-SHA256 `6b6a686dad5c6f2577b8c32139f5a41f05ca9c9112892e8e790b338234b6aa03`  
+SHA256 `b04a89e07fce01a5a5f26e509d43d86f7da1bdeabd486ab2c7b5ed92dcfa41e5`  
 
 > 📂 デフォルトのスキン インストール場所  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
