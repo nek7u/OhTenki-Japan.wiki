@@ -23,7 +23,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.11 MB, GitHub.com)  
-SHA256 `0bd6f6e2f92ec75655309e3c3d359f30caf0c3caaec7da211d80c26e93a54408`  
+SHA256 `4fe803d5a4de026ced095928953d8cc9fb76aa68c5db754fe0eb170002c13911`  
 
 > 📂 デフォルトのスキン インストール場所  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
@@ -33,9 +33,12 @@ SHA256 `0bd6f6e2f92ec75655309e3c3d359f30caf0c3caaec7da211d80c26e93a54408`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2024-07-28 (YYYY-MM-DD)  
+* 2024-08-02 (YYYY-MM-DD)  
+  * アイコン: 警報・注意報が重複して表示されるのを修正  
+  * コードの最適化  
+* 2024-07-28
   * アイコン: フォント サイズが正しく適用されない問題を修正
-* 2024-07-27 (YYYY-MM-DD)  
+* 2024-07-27  
   * 初回リリース  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
