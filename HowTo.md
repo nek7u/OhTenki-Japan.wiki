@@ -2,7 +2,7 @@
 
 <p><br></p>
 
-* [Rainmeter インストールと設定](#rainmeter-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A8%E8%A8%AD%E5%AE%9A)  
+* [Rainmeterインストールと設定]#rainmeter%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%A8%E8%A8%AD%E5%AE%9A)  
 * [スキンのインストール](#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)  
 * [スキンの読み込み](#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF)  
 * [スキンの種類](#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)  
@@ -11,7 +11,7 @@
 
 <p><br></p>
 
-## Rainmeter インストールと設定
+## Rainmeterインストールと設定
 
 > **Rainmeterとは**  
 
