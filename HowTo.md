@@ -37,9 +37,10 @@
 スキンをアンインストールするにはファイル エクスプローラーで フォルダごと削除してください。  
 例: `C:\Users\%USERNAME%\Documents\Rainmeter\Skins\OhTenki Japan`  
 
-<details><summary>さらに...</summary>
+<details><summary>more...</summary>
 
 <br />
+
 
 1. `C:\Users\%USERNAME%\Appdata\Roaming\Rainmeter\Rainmeter.ini`ファイルをテキスト エディタで開く  
 2. アンインストールしたスキンの設定情報を削除する  
@@ -60,6 +61,8 @@ AlwaysOnTop=0
 ```ini
 ```
 3. **Rainmeter.ini**ファイルを上書き保存する  
+4. スキンによってインストールされたプラグイン(**xxx.dll**)ファイルがあり、そのファイルが不要であれば（**他のスキンで使用していない場合に限る**）`C:\Users\%USERNAME%\AppData\Roaming\Rainmeter\Plugins` 内の**xxx.dll**ファイル削除が可能です  
+
 
 </details>
 
