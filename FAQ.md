@@ -143,9 +143,10 @@ Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
 OhTenki Japan|説明|ファイルやパス
 :-|:-|:-
 スキン|お天気アイコン・ビューアーのスキンや設定ファイル|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`
-お天気ビューア設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\Viewer.1\Settings.inc`
-お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\Icon.xxx.1\Settings.inc`
-登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
+お天気ビューア設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Viewer.1\Settings.inc`
+お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Icon.xxx.1\Settings.inc`
+登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
