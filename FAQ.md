@@ -128,6 +128,25 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 **A.** 東京の10日間天気を表示したい場合、東京と他に3地域(例、札幌・大阪・福岡)の合計4地域を選択してください。  
 4つで一つの画像が生成されるので、ちょうど良い大きさに表示されます。  
 
+<p><br></p>
+
+**Q. OhTenki Japanスキンの設定はどこに保存されますか**  
+**A.** 次の表を参照してください。  
+
+Rainmeter|ファイルやパス
+:-|:-
+Rainmeterプログラム|`C:\Program Files\Rainmeter`
+Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
+スキン|`C:\Users\%UserName%\Documents\Rainmeter\Skins`
+スキン付属のプラグイン|`C:\Users\%UserName%\AppData\Roaming\Rainmeter\Plugins`
+
+OhTenki Japan|説明|ファイルやパス
+:-|:-|:-
+スキン|お天気アイコン・ビューアーのスキンや設定ファイル|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`
+お天気ビューア設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\Viewer.1\Settings.inc`
+お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\Icon.xxx.1\Settings.inc`
+登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## トラブルシューティング
