@@ -37,6 +37,32 @@
 スキンをアンインストールするにはファイル エクスプローラーで フォルダごと削除してください。  
 例: `C:\Users\%USERNAME%\Documents\Rainmeter\Skins\OhTenki Japan`  
 
+<details><summary>さらに...</summary>
+
+<br />
+
+1. `C:\Users\%USERNAME%\Appdata\Roaming\Rainmeter\Rainmeter.ini`ファイルをテキスト エディタで開く  
+2. アンインストールしたスキンの設定情報を削除する  
+OhTenki Japanの場合  `[OhTenki Japan\Icon.Daily.1]`や`[OhTenki Japan\Viewer.1]`など  
+```ini
+[OhTenki Japan\Icon.Daily.1]
+Active=0
+SnapEdges=0
+KeepOnScreen=0
+FadeDuration=60
+WindowX=0
+WindowY=0
+ClickThrough=0
+Draggable=1
+AlwaysOnTop=0
+```
+から  
+```ini
+```
+3. **Rainmeter.ini**ファイルを上書き保存する  
+
+</details>
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## スキンの読み込み
