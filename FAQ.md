@@ -133,14 +133,14 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 **Q. OhTenki Japanスキンの設定はどこに保存されますか？**  
 **A.** 次の表を参照してください。  
 
-Rainmeter|ファイルやパス
+Rainmeter|フォルダー パス
 :-|:-
 Rainmeterプログラム|`C:\Program Files\Rainmeter`
 Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
 スキン|`C:\Users\%UserName%\Documents\Rainmeter\Skins`
 スキン付属のプラグイン|`C:\Users\%UserName%\AppData\Roaming\Rainmeter\Plugins`
 
-OhTenki Japan|説明|ファイルやパス
+OhTenki Japan|説明|ファイル パス
 :-|:-|:-
 スキン|お天気アイコン・ビューアーのスキンや設定ファイル|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`
 お天気ビューアー設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Viewer.1\Settings.inc`
