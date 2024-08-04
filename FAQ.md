@@ -138,6 +138,7 @@ Rainmeter|フォルダー パス
 Rainmeterプログラム|`C:\Program Files\Rainmeter`
 Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
 スキン|`C:\Users\%UserName%\Documents\Rainmeter\Skins`
+スキンのバックアップ|`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup`
 スキン付属のプラグイン|`C:\Users\%UserName%\AppData\Roaming\Rainmeter\Plugins`
 
 OhTenki Japan|説明|ファイル パス
