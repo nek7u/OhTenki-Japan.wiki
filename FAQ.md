@@ -36,7 +36,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 ## OhTenki Japanについて
 
 **Q. OhTenki Japanとは何ですか？**  
-**A.** **週間天気** **雨雲レーダー**や**天気図**などをデスクトップに表示するための[Rainmeter](https://www.rainmeter.net/)用スキンです  
+**A.** **週間天気**や**雨雲レーダー**などをデスクトップに表示するための[Rainmeter](https://www.rainmeter.net/)用スキンです  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/preview.png)  
 
 <details><summary>スキンの種類</summary>
