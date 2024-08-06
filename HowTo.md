@@ -63,7 +63,7 @@ AlwaysOnTop=0
 ```
 3. **Rainmeter.ini**ファイルを上書き保存する  
 4. スキンによってインストールされたプラグイン(**xxx.dll**)ファイルがあり、そのファイルが不要であれば（**他のスキンで使用していない場合に限る**）`C:\Users\%USERNAME%\AppData\Roaming\Rainmeter\Plugins` 内の**xxx.dll**ファイル削除が可能です  
-OhTenki Japanには `ConfigActive.dll`と`Mouse.dll` が付属しています
+OhTenki Japanスキンには `ConfigActive.dll`と`Mouse.dll` が付属しています
 
 
 </details>
