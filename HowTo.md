@@ -139,7 +139,7 @@ OhTenki Japanには `ConfigActive.dll`と`Mouse.dll` が付属しています
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
-## 使い方
+## 使用方法
 
 > **お天気アイコン**  
 
