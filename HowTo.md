@@ -178,6 +178,7 @@ OhTenki Japanスキンには `ConfigActive.dll`と`Mouse.dll` が付属してい
 
 <details><summary>参考画像</summary>
 
+<br />
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/color_tool1.png)
 
 </details>
