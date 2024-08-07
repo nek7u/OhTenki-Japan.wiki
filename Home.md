@@ -34,7 +34,10 @@ SHA256 `5d93eb9559ea727f9802b15aeb85776fd0d3117139a9f48ab079782d4b8d7e51`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2024-08-02 (YYYY-MM-DD)  
+* 2024-08-08 (YYYY-MM-DD)  
+  * アイコン: マウスホイールボタンのクリックで現在の日付や時間に戻るようにした  
+  * アイコン: 表示形式を追加  
+* 2024-08-02  
   * アイコン: 警報・注意報が重複して表示されないようにした  
   * コードの最適化  
 * 2024-07-28
