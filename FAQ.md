@@ -56,7 +56,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 <p><br></p>
 
 **Q. OhTenki Japanはどこでダウンロードできますか？**  
-**A.** [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin)からダウンロードしてください [![GitHub release](https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github)](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
+**A.** [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin)からダウンロードしてください [![Download](https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github)](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
 
 <p><br></p>
 
