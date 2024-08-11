@@ -103,7 +103,7 @@ OhTenki Japanスキンには `ConfigActive.dll`と`Mouse.dll` が付属してい
 
 > **地点の設定**  
 
-ある場所の天気を表示するには地点（緯度・経度）の設定をしてください。
+天気を表示するには地点（緯度・経度）の設定をしてください。
 
 1. スキンを右クリックし、メニューから 登録地 を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/menu_location1.png)  
