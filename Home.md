@@ -23,8 +23,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ## ダウンロード
 
-📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.12 MB, GitHub.com)  
-SHA256 `5d93eb9559ea727f9802b15aeb85776fd0d3117139a9f48ab079782d4b8d7e51`  
+📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.17 MB, GitHub.com)  
+SHA256 `35370067a48b262b66fabab0d07e000a566b0fb6f3565337b5d2268158bf19b7`  
 
 > 📂 デフォルトのスキン インストール場所  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
@@ -34,7 +34,10 @@ SHA256 `5d93eb9559ea727f9802b15aeb85776fd0d3117139a9f48ab079782d4b8d7e51`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2024-08-08 (YYYY-MM-DD)  
+* 2024-08-24 (YYYY-MM-DD)  
+  * アイコン: 誤字を修正  
+  * アイコン: デスクトップ ショートカット アイコンの色を変更  
+* 2024-08-08  
   * アイコン: マウスホイールボタンのクリックで現在の日付や時刻に戻るようにした  
   * アイコン: 表示形式を追加  
 * 2024-08-02  
