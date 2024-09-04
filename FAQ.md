@@ -95,7 +95,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 **降水量**: ツールチップに表示される降水量はすべて推定値であって、アメダスのような観測値ではありません。  
 **降雪量**: 降水量と同じく推定値です。  
 **気圧**: お天気アイコンでは`hPa`（ヘクトパスカル）として表示しています。（1mbar＝1hPa）  
-**雲量**: 分かりやすくするため、Cloud Coverの訳語として雲量と表示していますが、日本で使われる雲量と意味が違う点にご注意ください。[雲量](https://ja.wikipedia.org/wiki/%E9%9B%B2%E9%87%8F) - Wikipedia  
+**雲量**: 分かりやすくするため、Cloud Coverの訳語として雲量と表示していますが、日本で使われる雲量と意味が異なる点にご注意ください。[雲量](https://ja.wikipedia.org/wiki/%E9%9B%B2%E9%87%8F) - Wikipedia  
 
 |区分|時間|
 |:-:|:-:|
@@ -155,6 +155,41 @@ OhTenki Japan|説明|ファイル パス
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## トラブルシューティング
+
+**Q. Rainmeterが動かない。スキンがインストールできない。**  
+**A.** デフォルトのスキン インストール場所は`C:\Users\%UserName%\Documents\Rainmeter\Skins`フォルダが存在するか確認してください。  
+ドキュメント内に**Rainmeter**フォルダが無い場合は以下を確認してください。  
+
+<details><summary>次のステップ</summary>
+
+<br>
+
+**Windows 10の場合**  
+1. Windows スタート > 設定 > Windows セキュリティ > **ウィルスと脅威の防止**を開く  
+2. ページ下部までスクロールし、**ランサムウェア防止の管理**をクリック  
+3. **オフ**の場合はここで終了  
+4. **オン**の場合、**アプリをコントロールされたフォルダー アクセスで許可する**をクリック  
+5. 許可されたアプリを追加する > すべてのアプリを参照をクリック  
+6. `C:\Program Files\Rainmeter`内の`Rainmeter.exe`と`SkinInstaller.exe`を追加する  
+
+> 💡 Microsoftの**OneDrive**利用環境で、スキンの保存先が`C:\Users\%UserName%\OneDrive\Documents\Rainmeter\Skins`となっている環境ではトラブルになることが多いようです。保存先を変更することを検討してください。  
+> 1. `C:\Users\%UserName%\OneDrive\Documents\Rainmeter\Skins`を`C:\Users\%UserName%\Documents\Rainmeter\Skins`にコピー  
+> 2. **Rainmeterの管理**ウィンドウを開き、下部の**設定を編集**ボタンから設定ファイルを開き、**SkinPath**行を追加する
+> ```ini
+> [Rainmeter]
+> Logging=0
+> Language=1041
+> DisableAutoUpdate=1
+> DisableVersionCheck=1
+> Debug=0
+> SkinPath=C:\Users\YourName\Documents\Rainmeter\Skins
+> ```
+> 3. ファイルを上書き保存し、Rainmeterを再起動する  
+
+</details>
+
+
+<p><br></p>
 
 **Q. 天気が表示されません。**  
 **A.** インターネット接続環境に問題が無いか確認してください。  
