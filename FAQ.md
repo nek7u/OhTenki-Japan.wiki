@@ -157,7 +157,7 @@ OhTenki Japan|説明|ファイル パス
 ## トラブルシューティング
 
 **Q. Rainmeterが動かない。スキンがインストールできない。**  
-**A.** デフォルトのスキン インストール場所は`C:\Users\%UserName%\Documents\Rainmeter\Skins`フォルダが存在するか確認してください。  
+**A.** デフォルトのスキン インストール場所は`C:\Users\%UserName%\Documents\Rainmeter\Skins`フォルダが存在するか確認してください。
 ドキュメント内に**Rainmeter**フォルダが無い場合は以下を確認してください。  
 
 <details><summary>次のステップ</summary>
