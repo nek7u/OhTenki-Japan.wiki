@@ -24,17 +24,21 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.17 MB, GitHub.com)  
-SHA256 `35370067a48b262b66fabab0d07e000a566b0fb6f3565337b5d2268158bf19b7`  
+SHA256 `d5276f1843bffbb3f2497c14c5ff21213377e323d350e5ae7027a1b9d087d2d8`  
 
 > 📂 デフォルトのスキン インストール場所  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
 
-> 📍 [場所を設定するには](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
+> 📍 [地点を設定するには](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2024-08-24 (YYYY-MM-DD)  
+* 2024-10-01 (YYYY-MM-DD)  
+  * デスクトップ ショートカット用のコマンドを修正  
+  * 言語ファイルの更新  
+  * コンテキスト メニュー > 設定 > マウス スクロール 反転 を追加  
+* 2024-08-24  
   * アイコン: 誤字を修正  
   * アイコン: デスクトップ ショートカット アイコンの色を変更  
 * 2024-08-08  
