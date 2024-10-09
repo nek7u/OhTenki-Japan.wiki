@@ -46,8 +46,8 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 |プレビュー|名前|機能|更新|
 |:-|:-|:-|:-|
-|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />マウスホイールで日付切り替え<br />日付ダブルクリックで現在に戻す|20分|
-|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />マウスホイールで時間切り替え<br />時間ダブルクリックで現在に戻す|15分|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />マウスホイールで日付切り替え<br />中クリックで現在に戻す|20分|
+|![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />マウスホイールで時間切り替え<br />中クリックで現在に戻す|15分|
 |![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分|
 |![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />マウスホイールで画像切り替え<br />ダブルクリックで拡大・縮小|15分|
 
