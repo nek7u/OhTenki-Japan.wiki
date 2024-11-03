@@ -225,5 +225,36 @@ OhTenki Japan|説明|ファイル パス
 * メニュー > スタイル > テキストの影 なし  
 * メニュー > 設定 > パネルの表示数 を減らす  
 
+<p><br></p>
+
+**Q. アップデートしたらお天気ビューアーの設定が初期化されてしまった**  
+**A.**  バックアップは`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan`に保存されています。  
+1. `Skins\@Backup\OhTenki Japan\Viewer.1\Settings.inc` をテキスト エディタで開きます  
+2. 次の項目を `Skins\OhTenki Japan\Viewer.1\Settings.inc` の同じ項目に上書きコピーし、**ファイルを上書き保存**します  
+```ini
+INDEXES_WXI=
+INDEXES_WNI_FCST_DAY01=115
+INDEXES_WNI_FCST_DAY0=
+INDEXES_WNI_FCST_DAY1=
+INDEXES_WNI_FCST_DAY2=
+INDEXES_WNI_FCST_10DAYS=
+INDEXES_JWA_RADAR_RECENT=5
+INDEXES_JWA_RADAR_FCST_1H=
+INDEXES_JWA_RADAR_FCST_3H=
+INDEXES_JWA_RADAR_FCST_6H=
+INDEXES_JWA_RADAR_FCST_9H=
+INDEXES_JWA_RADAR_FCST_12H=
+INDEXES_JWA_PRECIPITATION_1H=
+INDEXES_JWA_TEMPERATURE=
+INDEXES_JWA_WIND=
+INDEXES_JWA_AQ_PM25=
+INDEXES_JWA_POLLEN_CEDAR=
+INDEXES_JWA_POLLEN_CYPRESS=
+INDEXES_JWA_SUNSHINE=
+INDEXES_JWA_SNOW_1H=
+INDEXES_JWA_THUNDER_FCST=
+```
+3. お天気ビューアーをマウスで右クリックし、メニューから**スキンの再読み込み**を左クリックします
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
