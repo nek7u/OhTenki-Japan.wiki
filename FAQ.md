@@ -229,10 +229,10 @@ OhTenki Japan|説明|ファイル パス
 
 **Q. アップデートしたらお天気ビューアーの設定が初期化されてしまった**  
 **A.**  バックアップは`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan`に保存されています。  
-1. `Skins\@Backup\OhTenki Japan\Viewer.1\Settings.inc` をテキスト エディタで開きます  
-2. 次の項目を `Skins\OhTenki Japan\Viewer.1\Settings.inc` の同じ項目に上書きコピーし、**ファイルを上書き保存**します  
+1. `Skins\@Backup\OhTenki Japan\Viewer.1\Settings.inc` をテキスト エディタで開きます。  
+2. 次のコードを参考に同じ行をコピーします。  
 
-<details><summary>コード...</summary>
+<details><summary>コードの例...</summary>
 
 <br>
 
@@ -262,7 +262,9 @@ INDEXES_JWA_THUNDER_FCST=
 
 </details>
 
-3. お天気ビューアーをマウスで右クリックし、メニューから**スキンの再読み込み**を左クリックします
+3. `Skins\OhTenki Japan\Viewer.1\Settings.inc` をテキスト エディタで開きます。  
+4. 先ほどコピーしたコードを貼り付け、**ファイルを上書き保存**します。  
+5. お天気ビューアーをマウスで右クリックし、メニューから**スキンの再読み込み**を左クリックします。
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
