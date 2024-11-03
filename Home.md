@@ -31,6 +31,10 @@ SHA256 `3cb910c0eb57b557e5d8aa69f3445415dde53fbf81cb830c413567f045430f39`
 
 > 📍 [地点を設定するには](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
 
+> [!IMPORTANT]
+> スキンのアップデート後、お天気ビューアーの設定をバックアップから復元するには  
+> FAQ > [トラブルシューティング](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0) を参照してください  
+
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
