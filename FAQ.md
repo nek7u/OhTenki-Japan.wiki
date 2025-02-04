@@ -185,6 +185,8 @@ OhTenki Japan|説明|ファイル パス
 > SkinPath=C:\Users\YourName\Documents\Rainmeter\Skins
 > ```
 > 3. ファイルを上書き保存し、Rainmeterを再起動する  
+>
+> See also: [OneDrive and Rainmeter](https://forum.rainmeter.net/viewtopic.php?t=45038)
 
 </details>
 
