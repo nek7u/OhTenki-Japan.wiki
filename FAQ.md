@@ -186,7 +186,7 @@ OhTenki Japan|説明|ファイル パス
 > ```
 > 3. ファイルを上書き保存し、Rainmeterを再起動する  
 >
-> See also: [OneDrive and Rainmeter](https://forum.rainmeter.net/viewtopic.php?t=45038)
+> See also: [Rainmeter and Windows security](https://forum.rainmeter.net/viewtopic.php?t=30869), [OneDrive and Rainmeter](https://forum.rainmeter.net/viewtopic.php?t=45038)
 
 </details>
 
