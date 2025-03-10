@@ -1,9 +1,11 @@
 <!-- #Rainmeter -->
 ![Windows](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-windows10-11.svg) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-rainmeter45gt.svg)](https://www.rainmeter.net/) ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/badge-scalableskin.svg)
-
 <p><br></p>
 
 ## OhTenki Japan -  お天気スキン
+
+[<img src="https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github" />](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
+
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/ohtenki-japan_preview.gif)  
 A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in JAPAN.  
 [Rainmeter](https://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
@@ -17,6 +19,10 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 <!-- What is a OhTenki Japan? -->
 [Rainmeter](https://www.rainmeter.net/) 用のお天気スキン。  
 デスクトップに週間天気や雨雲レーダーなどを表示します。
+
+> [!TIP]
+> * マウス ホイールボタンの回転で日時の移動  
+> * マウス ホイールボタンをクリックで現在の日時を表示  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
