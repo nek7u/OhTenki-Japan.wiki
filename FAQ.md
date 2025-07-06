@@ -113,13 +113,13 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 **Q. UVインデックスについて知りたい**  
 **A.** 値は⓪-⑯の範囲で表示されます。  
-値|状態
-:-:|:-
-11-16|極端に強い (Extreme)
-8-10|非常に強い (Very High)
-6-7|強い (High)
-3-5|中程度 (Moderate)
-0-2|弱い (Low)
+値|状態|Description
+:-:|:-|:-
+11-16|極端に強い|Extreme
+8-10|非常に強い|Very High
+6-7|強い|High
+3-5|中程度|Moderate
+0-2|弱い|Low
 
 気象庁 [UVインデックスとは](https://www.jma.go.jp/jma/kishou/know/env/uvhp/3-50uvindex_manual.html)  
 
