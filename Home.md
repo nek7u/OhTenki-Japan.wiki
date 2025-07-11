@@ -31,8 +31,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ## ダウンロード
 
-📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.17 MB, GitHub.com)  
-SHA256 `3cb910c0eb57b557e5d8aa69f3445415dde53fbf81cb830c413567f045430f39`  
+📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.22 MB, GitHub.com)  
+SHA256 `25d60d0093f97d22d2fca3abbbc25bc0ccb0d2dbc5c826109111260e0c1a2527`  
 <p><br></p>
 
 > 📂 デフォルトのスキン インストール場所  
@@ -47,19 +47,22 @@ SHA256 `3cb910c0eb57b557e5d8aa69f3445415dde53fbf81cb830c413567f045430f39`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2024-11-03 (YYYY-MM-DD)  
+* 2025-07-12 (YYYY-MM-DD)  
+  * アイコン: 予報 14日から15日に、47時間から48時間に修正
+  * 言語ファイルの更新
+* 2024-11-03  
   * アイコン: 時間の表示形式を修正  
   * アイコン: メニュー > 設定 > マウス スクロール サイズ を追加  
   * アイコン: メニュー > スタイル > 枠線の幅、枠線の色 を追加  
   * ビューアー: メニュー > スタイル > 枠線の幅、枠線の色 を追加  
-* 2024-10-01
-  * デスクトップ ショートカット用のコマンドを修正  
-  * 言語ファイルの更新  
-  * コンテキスト メニュー > 設定 > マウス スクロール 反転 を追加  
 <details><summary>more...</summary>
 
 <br>
 
+* 2024-10-01
+  * デスクトップ ショートカット用のコマンドを修正  
+  * 言語ファイルの更新  
+  * コンテキスト メニュー > 設定 > マウス スクロール 反転 を追加  
 * 2024-08-24  
   * アイコン: 誤字を修正  
   * アイコン: デスクトップ ショートカット アイコンの色を変更  
