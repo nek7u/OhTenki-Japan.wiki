@@ -51,8 +51,7 @@ SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`
 
 > [!IMPORTANT]
 > **スキンを 2025-07-18 にアップデートする前に！！**  
-> `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan` のフォルダ名を変更(`OhTenki Japan.sav`)してから、  
-> **OhTenki-Japan.rmskin**を開きアップデートしてください。
+> `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan` のフォルダ名を変更(`OhTenki Japan.sav`)してから、**OhTenki-Japan.rmskin**を開きアップデートしてください。
 
 <p><br></p>
 
