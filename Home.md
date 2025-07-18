@@ -50,14 +50,14 @@ SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`
 <p><br></p>
 
 > [!IMPORTANT]
-> スキンをアップデートした場合は、お天気アイコン **Daily, Hourly, Now** で メニュー > 登録地 から場所を選び直してください。
+> **スキンを 2025-07-18 にアップデートする前に！！**  
+> `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan` のフォルダ名を変更(`OhTenki Japan.sav`)してから、  
+> **OhTenki-Japan.rmskin**を開きアップデートしてください。
 
 <p><br></p>
 
 > [!TIP]
-> * スキンのバックアップは `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup` に保存されることがあります。  
-> * 各設定ファイルの内容は [FAQ](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#ohtenki-japan%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) を参照してください。
-
+> * スキンをアップデートした場合は、お天気アイコン **Daily, Hourly, Now** で メニュー > 登録地 から場所を選び直してください。
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
