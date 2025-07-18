@@ -32,7 +32,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.22 MB, GitHub.com)  
-SHA256 `25d60d0093f97d22d2fca3abbbc25bc0ccb0d2dbc5c826109111260e0c1a2527`  
+SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`  
+
 <p><br></p>
 
 > 📂 デフォルトのスキン インストール場所  
@@ -40,25 +41,42 @@ SHA256 `25d60d0093f97d22d2fca3abbbc25bc0ccb0d2dbc5c826109111260e0c1a2527`
 
 > 📍 [地点を設定するには](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
 
+<!--
 > [!IMPORTANT]
 > スキンのアップデート後、お天気ビューアーの設定をバックアップから復元するには  
 > FAQ > [トラブルシューティング](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0) を参照してください  
+-->
+
+<p><br></p>
+
+> [!IMPORTANT]
+> スキンをアップデートした場合は、お天気アイコン **Daily, Hourly, Now** で メニュー > 登録地 から場所を選び直してください。
+
+<p><br></p>
+
+> [!TIP]
+> * スキンのバックアップは `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup` に保存されることがあります。  
+> * 各設定ファイルの内容は [FAQ](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#ohtenki-japan%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) を参照してください。
+
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
+* 2025-07-18 (YYYY-MM-DD)  
+  * 登録地などの設定が消えてしまう問題を修正
+  * 言語ファイルの更新
 * 2025-07-12 (YYYY-MM-DD)  
   * アイコン: 予報 14日から15日に、47時間から48時間に修正
   * 言語ファイルの更新
+<details><summary>more...</summary>
+
+<br>
+
 * 2024-11-03  
   * アイコン: 時間の表示形式を修正  
   * アイコン: メニュー > 設定 > マウス スクロール サイズ を追加  
   * アイコン: メニュー > スタイル > 枠線の幅、枠線の色 を追加  
   * ビューアー: メニュー > スタイル > 枠線の幅、枠線の色 を追加  
-<details><summary>more...</summary>
-
-<br>
-
 * 2024-10-01
   * デスクトップ ショートカット用のコマンドを修正  
   * 言語ファイルの更新  
