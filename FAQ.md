@@ -245,7 +245,7 @@ OhTenki Japan|説明|ファイル パス
 <p><br></p>
 
 **Q. アップデートしたらお天気ビューアーの設定が初期化されてしまった**  
-**A.**  バックアップは`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan`に保存されています。  
+**A.**  通常 バックアップは`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan`に保存されています。  
 1. `Skins\@Backup\OhTenki Japan\Viewer.1\Settings.inc` をテキスト エディタで開きます。  
 2. 次のコードを参考に同じ行をコピーします。  
 
