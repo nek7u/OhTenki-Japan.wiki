@@ -176,13 +176,9 @@ OhTenki Japanスキンには `ConfigActive.dll`と`Mouse.dll` が付属してい
 お天気アイコン > メニュー > スタイル > 背景の色 から Color Tool を起動します。  
 カラー スウォッチ（色見本）から色を選ぶだけでなく、色を混ぜて好みの色を生成することもできます。  
 
-<details><summary>参考画像</summary>
-
 <br />
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/howto/color_tool1.png)
-
-</details>
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
