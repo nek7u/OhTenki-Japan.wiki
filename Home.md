@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.22 MB, GitHub.com)  
-SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`  
+SHA256 `3e822181c33209435d51e34b9e8739a348a4de28e613724e3476e3a3045ef20d`  
 
 <p><br></p>
 
@@ -49,11 +49,13 @@ SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`
 
 <p><br></p>
 
+<!--
 > [!IMPORTANT]
 > **スキンを 2025-07-18 にアップデートする前に！！**  
 > `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan` のフォルダ名を変更(`OhTenki Japan.save`)してから、ダウンロードした**OhTenki-Japan.rmskin**を開きアップデートしてください。
 
 <p><br></p>
+-->
 
 > [!TIP]
 > * スキンをアップデートした場合は、お天気アイコン **Daily, Hourly, Now** で メニュー > 登録地 から場所を選び直してください。
@@ -61,16 +63,20 @@ SHA256 `871788550fd029e0eff23a95e1c530d01d8d36d193157e58698778dcc2f42223`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2025-07-18 (YYYY-MM-DD)  
-  * 登録地などの設定が消えてしまう問題を修正
+* 2025-09-07 (YYYY-MM-DD)  
+  * アイコン: スキンのアップデート間隔を微調整
+  * ビューアー: Wikiページへのリンクを修正
   * 言語ファイルの更新
-* 2025-07-12 (YYYY-MM-DD)  
-  * アイコン: 予報 14日から15日に、47時間から48時間に修正
+* 2025-07-18  
+  * 登録地などの設定が消えてしまう問題を修正
   * 言語ファイルの更新
 <details><summary>more...</summary>
 
 <br>
 
+* 2025-07-12  
+  * アイコン: 予報 14日から15日に、47時間から48時間に修正
+  * 言語ファイルの更新
 * 2024-11-03  
   * アイコン: 時間の表示形式を修正  
   * アイコン: メニュー > 設定 > マウス スクロール サイズ を追加  
