@@ -36,20 +36,32 @@ SHA256 `3e822181c33209435d51e34b9e8739a348a4de28e613724e3476e3a3045ef20d`
 
 <p><br></p>
 
+> [!NOTE]
+> インストール後にやること  
+> 1. [地点の設定](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
+> 2. スキン右クリック > スタイル > テーマ を選ぶ。おすすめは**ライトテキスト**  
+
+<p><br></p>
+
+> [!IMPORTANT]
+> アップデート後にやること  
+> 1. お天気アイコン **Daily** 右クリック > 登録地 > 場所を選ぶ
+> 2. お天気アイコン **Hourly, Now** も同様
+
+
+<!--
 > 📂 デフォルトのスキン インストール場所  
 > &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan` 
 
 > 📍 [地点を設定するには](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
 
-<!--
+
 > [!IMPORTANT]
 > スキンのアップデート後、お天気ビューアーの設定をバックアップから復元するには  
 > FAQ > [トラブルシューティング](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0) を参照してください  
--->
 
 <p><br></p>
 
-<!--
 > [!IMPORTANT]
 > **スキンを 2025-07-18 にアップデートする前に！！**  
 > `C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup\OhTenki Japan` のフォルダ名を変更(`OhTenki Japan.save`)してから、ダウンロードした**OhTenki-Japan.rmskin**を開きアップデートしてください。
@@ -57,8 +69,6 @@ SHA256 `3e822181c33209435d51e34b9e8739a348a4de28e613724e3476e3a3045ef20d`
 <p><br></p>
 -->
 
-> [!TIP]
-> * スキンをアップデートした場合は、お天気アイコン **Daily, Hourly, Now** で メニュー > 登録地 から場所を選び直してください。
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
