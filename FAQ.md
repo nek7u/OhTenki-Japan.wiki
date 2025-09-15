@@ -102,7 +102,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 |日中 (day)|07:00-19:00|
 |夜 (night)|19:00-07:00|
 
-<details><summary>参考 気象庁 時間帯別の表現・呼び方</summary>
+<details><summary>気象庁 時間帯別の表現・呼び方</summary>
 
 <br>
 
