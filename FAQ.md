@@ -66,7 +66,7 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 <p><br></p>
 
 **Q. 地域や地点はどうやって設定しますか？**  
-**A.** お天気アイコンを右クリックし、**登録地**を左クリック、**登録地の編集**を左クリックします。詳しくは [地点の設定](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A) を参照してください  
+**A.** お天気アイコンを右クリックし、**登録地**を左クリック、**登録地の編集**を左クリックします。詳しくは [地点の登録](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A) を参照してください  
 
 <p><br></p>
 
