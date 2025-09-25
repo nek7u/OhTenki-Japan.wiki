@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.22 MB, GitHub.com)  
-SHA256 `3e822181c33209435d51e34b9e8739a348a4de28e613724e3476e3a3045ef20d`  
+SHA256 `1be11b79d59c4918d9da8d66690f59509cf3a9b975c79052172f413caf82d71b`  
 
 <p><br></p>
 
@@ -73,17 +73,22 @@ SHA256 `3e822181c33209435d51e34b9e8739a348a4de28e613724e3476e3a3045ef20d`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2025-09-07 (YYYY-MM-DD)  
+* 2025-09-26 (YYYY-MM-DD)    
+  * アイコン: テキスト ラベルがずれて表示される問題に対応
+  * アイコン: メニュー > スタイル > 枠線の表示の設定を追加  
+  * 言語ファイルの更新
+* 2025-09-07
   * アイコン: スキンのアップデート間隔を微調整
   * ビューアー: Wikiページへのリンクを修正
   * 言語ファイルの更新
-* 2025-07-18  
-  * 登録地などの設定が消えてしまう問題を修正
-  * 言語ファイルの更新
+
 <details><summary>more...</summary>
 
 <br>
 
+* 2025-07-18  
+  * 登録地などの設定が消えてしまう問題を修正
+  * 言語ファイルの更新
 * 2025-07-12  
   * アイコン: 予報 14日から15日に、47時間から48時間に修正
   * 言語ファイルの更新
