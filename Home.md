@@ -4,7 +4,7 @@
 
 ## OhTenki Japan -  お天気スキン
 
-[<img src="https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github" height="30" />](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
+[<img src="https://img.shields.io/github/v/release/nek7u/OhTenki-Japan?include_prereleases&label=OhTenki-Japan&style=social&logo=github" height="27" />](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) 
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/home/ohtenki-japan_preview.gif)  
 A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in JAPAN.  
