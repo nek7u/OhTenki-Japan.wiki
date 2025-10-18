@@ -31,8 +31,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ## ダウンロード
 
-📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.22 MB, GitHub.com)  
-SHA256 `1be11b79d59c4918d9da8d66690f59509cf3a9b975c79052172f413caf82d71b`  
+📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.23 MB, GitHub.com)  
+SHA256 `3c379f92e9f26506ec8d1c1395e885d652736db5cdf50a75d55c8ec609156963`  
 
 <p><br></p>
 
@@ -73,19 +73,25 @@ SHA256 `1be11b79d59c4918d9da8d66690f59509cf3a9b975c79052172f413caf82d71b`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
+* 2025-10-18
+  * ビューアー: 天気関連の画像取得元からNHKを削除
+  * ビューアー: メニュー > ヘルプ > アップデートを確認 追加
+  * アイコン: メニュー > ヘルプ > アップデートを確認 追加
+
+  * 言語ファイルの更新
 * 2025-09-26 (YYYY-MM-DD)    
   * アイコン: テキスト ラベルがずれて表示される問題に対応 ([Issues #3](https://github.com/nek7u/OhTenki-Japan/issues/3))
   * アイコン: メニュー > スタイル > 枠線の表示設定を追加  
-  * 言語ファイルの更新
-* 2025-09-07
-  * アイコン: スキンのアップデート間隔を微調整
-  * ビューアー: Wikiページへのリンクを修正
   * 言語ファイルの更新
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2025-09-07
+  * アイコン: スキンのアップデート間隔を微調整
+  * ビューアー: Wikiページへのリンクを修正
+  * 言語ファイルの更新
 * 2025-07-18  
   * 登録地などの設定が消えてしまう問題を修正
   * 言語ファイルの更新
