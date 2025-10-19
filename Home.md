@@ -73,12 +73,12 @@ SHA256 `3c379f92e9f26506ec8d1c1395e885d652736db5cdf50a75d55c8ec609156963`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2025-10-18
+* 2025-10-18 (YYYY-MM-DD)  
   * ビューアー: 天気関連の画像取得元からNHKを削除
   * ビューアー: メニュー > ヘルプ > アップデートを確認の追加
   * アイコン: メニュー > ヘルプ > アップデートを確認の追加
 
-* 2025-09-26 (YYYY-MM-DD)    
+* 2025-09-26    
   * アイコン: テキスト ラベルがずれて表示される問題に対応 ([Issues #3](https://github.com/nek7u/OhTenki-Japan/issues/3))
   * アイコン: メニュー > スタイル > 枠線の表示設定を追加  
   * 言語ファイルの更新
