@@ -74,7 +74,7 @@ SHA256 `514069b6e1d7645248f5d166c320d109c93ff401d84c28ff961785b178840343`
 
 ## 更新履歴  
 * 2025-10-19 (YYYY-MM-DD)  
-  * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正
+  * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正 ([Issues #30](https://github.com/nek7u/OhTenki-Japan/issues/30))  
 
 * 2025-10-18  
   * ビューアー: 天気関連の画像取得元からNHKを削除
