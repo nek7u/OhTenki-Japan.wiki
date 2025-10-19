@@ -151,6 +151,6 @@ SHA256 `3c379f92e9f26506ec8d1c1395e885d652736db5cdf50a75d55c8ec609156963`
 
 **Weather Data & Images**  
 * Weather data by [weather.com](https://weather.com/)  
-* Weather images by [tenki.jp](https://tenki.jp/), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [Japan Meteorological Agency](https://www.data.jma.go.jp/obd/stats/data/mdrr/)  
+* Weather images by [tenki.jp](https://tenki.jp/), [Weathernews](https://weathernews.jp/), [Japan Meteorological Agency](https://www.data.jma.go.jp/obd/stats/data/mdrr/)  
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
