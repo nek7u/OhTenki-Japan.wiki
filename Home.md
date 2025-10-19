@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.23 MB, GitHub.com)  
-SHA256 `3c379f92e9f26506ec8d1c1395e885d652736db5cdf50a75d55c8ec609156963`  
+SHA256 `514069b6e1d7645248f5d166c320d109c93ff401d84c28ff961785b178840343`  
 
 <p><br></p>
 
@@ -73,7 +73,10 @@ SHA256 `3c379f92e9f26506ec8d1c1395e885d652736db5cdf50a75d55c8ec609156963`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2025-10-18 (YYYY-MM-DD)  
+* 2025-10-19 (YYYY-MM-DD)  
+  * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正
+
+* 2025-10-18  
   * ビューアー: 天気関連の画像取得元からNHKを削除
   * ビューアー: メニュー > ヘルプ > アップデートを確認の追加
   * アイコン: メニュー > ヘルプ > アップデートを確認の追加
