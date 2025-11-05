@@ -124,6 +124,19 @@ OhTenki Japanスキンはパソコンへの負荷をできるだけ少なくす�
 
 気象庁 [UVインデックスとは](https://www.jma.go.jp/jma/kishou/know/env/uvhp/3-50uvindex_manual.html)  
 
+<p><br></p>
+
+**Q. 空気質 (Air Quality) について知りたい**  
+**A.** AQI (Air Quality Index) は 1-6 の範囲 (EPA) で数字が小さいほど空気がきれいであることを示します。  
+|項目|Description|Wikipediaリンク| 
+|:-:|:-|:-|
+AQI|Air Quality Index|[空気質指数](https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%B0%97%E8%B3%AA%E6%8C%87%E6%95%B0)
+PM2.5|Particulate matter less than 2.5 microns|[PM2.5](https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA)
+PM10|Particulate matter less than 10 microns|[PM10](https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA)
+O3|Ozone|[オゾン](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%BE%E3%83%B3)
+CO|Carbon Monoxide|[一酸化炭素](https://ja.wikipedia.org/wiki/%E4%B8%80%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0)
+SO2|Sulfur Dioxide|[二酸化硫黄](https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%A1%AB%E9%BB%84)
+NO2|Nitrogen Dioxide|[二酸化窒素](https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%AA%92%E7%B4%A0)
 
 <p><br></p>
 
