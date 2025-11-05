@@ -180,6 +180,15 @@ OhTenki Japan|説明|ファイル パス
 お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Icon.xxx.1\Settings.inc`
 登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
 
+<p><br></p>
+
+**Q. スキンのフォルダー`Icon.Daily.1`の`1`は何を意味してますか？**  
+**A.** スキンの右クリックから 設定 > `スキン フォルダーを開く`を選択すると、ファイル エクスプローラーが表示されます。フォルダーをコピーし設定することで、複数のお天気アイコンやお天気ビューアーを同時にデスクトップに表示できます。フォルダー名を`Icon.Daily.2` `Icon.Daily.3`とするためです。自宅と学校や勤務先など複数表示すると便利かもしれません。  
+<details><summary>参考画像</summary>
+<br>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/refs/heads/main/wiki/images/faq/skin_folder_no.png)
+</details> 
 
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
