@@ -209,6 +209,12 @@ OhTenki Japan|説明|ファイル パス
 
 <p><br></p>
 
+**Q. Rainmeterをアンインストールしたい**  
+**A.** Rainmeterを終了した後、Windowsの設定 > アプリ > インストールされているアプリ から Rainmeterをアンインストールしてください。  
+> [Clean Rainmeter Uninstall](https://docs.rainmeter.net/tips/clean-rainmeter-uninstall/)  
+
+<p><br></p>
+
 **Q. 天気が表示されません。**  
 **A.** インターネット接続環境に問題が無いか確認してください。  
 
