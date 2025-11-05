@@ -263,6 +263,9 @@ OhTenki Japan|説明|ファイル パス
 ![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/text_editor_settings.png)  
 </details>
 
+> 登録地 (緯度・経度)、ブックマーク、日曜日と土曜日のテキスト色、最高気温・最低気温のテキスト色などを設定しているファイル  
+> `C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
+
 <p><br></p>
 
 **Q. お天気アイコン Daily, Hourlyでスクロールが遅い**  
