@@ -31,8 +31,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ## ダウンロード
 
-📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.23 MB, GitHub.com)  
-SHA256 `514069b6e1d7645248f5d166c320d109c93ff401d84c28ff961785b178840343`  
+📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.24 MB, GitHub.com)  
+SHA256 `2208ee4d20a61c0a3d85e52ffe38abb2fb38ca58fc1cf3e382e582976991603c`  
 
 <p><br></p>
 
@@ -73,23 +73,27 @@ SHA256 `514069b6e1d7645248f5d166c320d109c93ff401d84c28ff961785b178840343`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2025-10-19 (YYYY-MM-DD)  
+* 2026-01-07 (YYYY-MM-DD)  
+  * ビューアー: ウェザーニュースのメニューから **10日間天気** を削除  
+  * アイコン: Dailyで過去の積雪量を表示するように修正  
+  * プラグイン: Mouse.dll の更新 (from 3.2.0 to 3.2.2)  
+
+* 2025-10-19  
   * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正 ([Issues #30](https://github.com/nek7u/OhTenki-Japan/issues/30))  
 
-* 2025-10-18  
-  * ビューアー: 天気関連の画像取得元からNHKを削除
-  * ビューアー: メニュー > ヘルプ > アップデートを確認の追加
-  * アイコン: メニュー > ヘルプ > アップデートを確認の追加
-
-* 2025-09-26    
-  * アイコン: テキスト ラベルがずれて表示される問題に対応 ([Issues #3](https://github.com/nek7u/OhTenki-Japan/issues/3))
-  * アイコン: メニュー > スタイル > 枠線の表示設定を追加  
-  * 言語ファイルの更新
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2025-10-18  
+  * ビューアー: 天気関連の画像取得元からNHKを削除
+  * ビューアー: メニュー > ヘルプ > アップデートを確認の追加
+  * アイコン: メニュー > ヘルプ > アップデートを確認の追加
+* 2025-09-26    
+  * アイコン: テキスト ラベルがずれて表示される問題に対応 ([Issues #3](https://github.com/nek7u/OhTenki-Japan/issues/3))
+  * アイコン: メニュー > スタイル > 枠線の表示設定を追加  
+  * 言語ファイルの更新
 * 2025-09-07
   * アイコン: スキンのアップデート間隔を微調整
   * ビューアー: Wikiページへのリンクを修正
@@ -136,7 +140,7 @@ SHA256 `514069b6e1d7645248f5d166c320d109c93ff401d84c28ff961785b178840343`
 **Plugins**
 * [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
 * [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720) by [jsmorley](https://github.com/jsmorley) and [TheAzack9](https://github.com/TheAzack9)  
-* [Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)
+* [Mouse.dll](https://github.com/jsmorley/PluginMouse) by [NighthawkSLO](https://github.com/NighthawkSLO), fixed by [RicardoTM](https://github.com/RicardoTM05), shared by [jsmorley](https://github.jsmorleycom/jsmorley)
 
 **Addons & Libraries**
 * [nircmd.exe](https://www.nirsoft.net/utils/nircmd.html) (64 bit) by [NirSoft](https://www.nirsoft.net), SHA256 `7160DB2B7A6680480E64F0845512D203A575F807831FAF9A652AAEF0988F876C`  
