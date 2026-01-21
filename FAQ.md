@@ -167,6 +167,13 @@ NO2|Nitrogen Dioxide|[二酸化窒素](https://ja.wikipedia.org/wiki/%E4%BA%8C%E
 **Q. OhTenki Japanスキンの設定はどこに保存されますか？**  
 **A.** 以下の表を参照してください。  
 
+OhTenki Japan|説明|ファイル パス
+:-|:-|:-
+スキン|お天気アイコン・ビューアー|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`
+お天気ビューアー設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Viewer.1\Settings.inc`
+お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Icon.xxx.1\Settings.inc`
+登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
+
 Rainmeter|フォルダー パス
 :-|:-
 Rainmeterプログラム|`C:\Program Files\Rainmeter`
@@ -174,13 +181,6 @@ Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
 スキン|`C:\Users\%UserName%\Documents\Rainmeter\Skins`
 スキンのバックアップ|`C:\Users\%UserName%\Documents\Rainmeter\Skins\@Backup`
 スキン付属のプラグイン|`C:\Users\%UserName%\AppData\Roaming\Rainmeter\Plugins`
-
-OhTenki Japan|説明|ファイル パス
-:-|:-|:-
-スキン|お天気アイコン・ビューアー|`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenki Japan`
-お天気ビューアー設定|選択画像の番号など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Viewer.1\Settings.inc`
-お天気アイコン設定|フォントや色の設定、緯度と経度の座標|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\Icon.xxx.1\Settings.inc`
-登録地・ブックマーク|メニュー > 登録地 に表示される一覧など|`C:\Users\%UserName%\Documents\Rainmeter\Skins\`<br />`OhTenki Japan\@Resources\Locales\Preferences.ja-JP.inc`
 
 <p><br></p>
 
