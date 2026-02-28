@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.24 MB, GitHub.com)  
-SHA256 `2208ee4d20a61c0a3d85e52ffe38abb2fb38ca58fc1cf3e382e582976991603c`  
+SHA256 `6da4d69076913f272c62a1320f1f689b0a3c485a2d7bd5c2c0d0e3da42ee9ff0`  
 
 <p><br></p>
 
@@ -73,19 +73,21 @@ SHA256 `2208ee4d20a61c0a3d85e52ffe38abb2fb38ca58fc1cf3e382e582976991603c`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-01-07 (YYYY-MM-DD)  
+* 2026-02-28 (YYYY-MM-DD)  
+  * アイコン: 不具合が発生する可能性のあるコードを修正  
+(スキン右クリック > **気象庁 ナウキャスト**, **ウェザーニュース** が動作しなくなる可能性があったのを修正)  
+
+* 2026-01-07  
   * ビューアー: ウェザーニュースのメニューから10日間天気を削除  
   * アイコン: Daily過去の日付で降雪量を表示するように修正  
   * プラグイン: Mouse.dll の更新 (from 3.2.0 to 3.2.2)  
-
-* 2025-10-19  
-  * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正 ([Issues #30](https://github.com/nek7u/OhTenki-Japan/issues/30))  
-
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2025-10-19  
+  * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正 ([Issues #30](https://github.com/nek7u/OhTenki-Japan/issues/30))  
 * 2025-10-18  
   * ビューアー: 天気関連の画像取得元からNHKを削除
   * ビューアー: メニュー > ヘルプ > アップデートを確認の追加
