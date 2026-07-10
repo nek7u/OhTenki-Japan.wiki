@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.24 MB, GitHub.com)  
-SHA256 `6da4d69076913f272c62a1320f1f689b0a3c485a2d7bd5c2c0d0e3da42ee9ff0`  
+SHA256 `85db79e00a5738206ef965f5b06e6c144fc761575a25646162e39d12ee4003d9`  
 
 <p><br></p>
 
@@ -73,19 +73,21 @@ SHA256 `6da4d69076913f272c62a1320f1f689b0a3c485a2d7bd5c2c0d0e3da42ee9ff0`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-02-28 (YYYY-MM-DD)  
+* 2026-07-10 (YYYY-MM-DD)  
+  * コンテキスト メニューなどでテキストが正しく表示されなくなる可能性があるのを修正  
+
+* 2026-02-28  
   * アイコン: 不具合が発生する可能性のあるコードを修正  
 (スキン右クリック > **気象庁 ナウキャスト**, **ウェザーニュース** が動作しなくなる可能性があったのを修正)  
 
-* 2026-01-07  
-  * ビューアー: ウェザーニュースのメニューから10日間天気を削除  
-  * アイコン: Daily過去の日付で降雪量を表示するように修正  
-  * プラグイン: Mouse.dll の更新 (from 3.2.0 to 3.2.2)  
 
 <details><summary>more...</summary>
 
 <br>
-
+* 2026-01-07  
+  * ビューアー: ウェザーニュースのメニューから10日間天気を削除  
+  * アイコン: Daily過去の日付で降雪量を表示するように修正  
+  * プラグイン: Mouse.dll の更新 (from 3.2.0 to 3.2.2)  
 * 2025-10-19  
   * Font Selector: フォント プレビューを有効にしていると、スキンの位置がずれる問題を修正 ([Issues #30](https://github.com/nek7u/OhTenki-Japan/issues/30))  
 * 2025-10-18  
