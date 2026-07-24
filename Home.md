@@ -142,7 +142,7 @@ SHA256 `7a35d43150e986c41fc3383abeb6a04b40447e746c9882491d9d0917c759a1b3`
 ## 使用アプリやデータ
 
 **App**
-* [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
+* [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [poiru](https://github.com/poiru), [Community](https://forum.rainmeter.net/)  
 
 **Plugins**
 * [ActionTimer](https://docs.rainmeter.net/manual/plugins/actiontimer/), [RunCommand](https://docs.rainmeter.net/manual/plugins/runcommand/) by [Brian](https://github.com/brianferguson)
