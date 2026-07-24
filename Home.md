@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.24 MB, GitHub.com)  
-SHA256 `85db79e00a5738206ef965f5b06e6c144fc761575a25646162e39d12ee4003d9`  
+SHA256 `7a35d43150e986c41fc3383abeb6a04b40447e746c9882491d9d0917c759a1b3`  
 
 <p><br></p>
 
@@ -73,17 +73,20 @@ SHA256 `85db79e00a5738206ef965f5b06e6c144fc761575a25646162e39d12ee4003d9`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-07-10 (YYYY-MM-DD)  
-  * コンテキスト メニューなどでテキストが正しく表示されなくなる可能性があるのを修正  
+* 2026-07-24 (YYYY-MM-DD)  
+  * コンテキスト メニュー > ヘルプ > アップデートを確認 と スキンについて が機能しないのを修正 (Rainmeter 5.x)  
 
-* 2026-02-28  
-  * アイコン: 不具合が発生する可能性のあるコードを修正  
-(スキン右クリック > **気象庁 ナウキャスト**, **ウェザーニュース** が動作しなくなる可能性があったのを修正)  
+* 2026-07-10  
+  * コンテキスト メニューなどでテキストが正しく表示されなくなる可能性があるのを修正  
 
 
 <details><summary>more...</summary>
 
 <br>
+
+* 2026-02-28  
+  * アイコン: 不具合が発生する可能性のあるコードを修正  
+(スキン右クリック > **気象庁 ナウキャスト**, **ウェザーニュース** が動作しなくなる可能性があったのを修正) 
 * 2026-01-07  
   * ビューアー: ウェザーニュースのメニューから10日間天気を削除  
   * アイコン: Daily過去の日付で降雪量を表示するように修正  
