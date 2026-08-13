@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.24 MB, GitHub.com)  
-SHA256 `7a35d43150e986c41fc3383abeb6a04b40447e746c9882491d9d0917c759a1b3`  
+SHA256 `f088fbb8be8d7d4fea3efeb1642197199538425eb30a984fe611dd6d82ed2e20`  
 
 <p><br></p>
 
@@ -73,17 +73,20 @@ SHA256 `7a35d43150e986c41fc3383abeb6a04b40447e746c9882491d9d0917c759a1b3`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-07-24 (YYYY-MM-DD)  
-  * コンテキスト メニュー > ヘルプ > アップデートを確認 と スキンについて が機能しないのを修正 (Rainmeter 5.x)  
+* 2026-08-14 (YYYY-MM-DD)  
+  * アイコン: ツールチップの日付が正しく表示されない問題を修正 (Rainmeter 5.x)  
+  * コンテキスト メニュー > 設定 > スキンをデバッグ (Rainmeter 5.x)  
 
-* 2026-07-10  
-  * コンテキスト メニューなどでテキストが正しく表示されなくなる可能性があるのを修正  
+* 2026-07-24  
+  * コンテキスト メニュー > ヘルプ > アップデートを確認 と スキンについて が機能しないのを修正 (Rainmeter 5.x)   
 
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2026-07-10  
+  * コンテキスト メニューなどでテキストが正しく表示されなくなる可能性があるのを修正  
 * 2026-02-28  
   * アイコン: 不具合が発生する可能性のあるコードを修正  
 (スキン右クリック > **気象庁 ナウキャスト**, **ウェザーニュース** が動作しなくなる可能性があったのを修正) 
