@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.27 MB, GitHub.com)  
-SHA256 `65012dbd3eb64bf46cf819092c3b290c7db0be368220aa5c169bee2681d635b1`  
+SHA256 `1633c239e0d4ab065ac4420f97b03d6a22780face5f2820969bb5f8a67b9e710`  
 
 <p><br></p>
 
@@ -73,20 +73,21 @@ SHA256 `65012dbd3eb64bf46cf819092c3b290c7db0be368220aa5c169bee2681d635b1`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-09-16 (YYYY-MM-DD)  
+* 2026-09-24 (YYYY-MM-DD)  
+  * アイコン: メニュー > tenki.jp を追加  
+* 2026-09-16  
   * アイコン: 日付や時刻、アイコン、気温...を メニュー > ラベル > に移動
   * Font Selector, Color Tool, Slider を更新
   * コンテキスト メニュー用のコードを書き換え 
-
-* 2026-08-14  
-  * アイコン: ツールチップの日付が正しく表示されない問題を修正 (Rainmeter 5.x)  
-  * コンテキスト メニュー > 設定 > スキンをデバッグ (Rainmeter 5.x)  
 
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2026-08-14  
+  * アイコン: ツールチップの日付が正しく表示されない問題を修正 (Rainmeter 5.x)  
+  * コンテキスト メニュー > 設定 > スキンをデバッグ (Rainmeter 5.x) 
 * 2026-07-24  
   * コンテキスト メニュー > ヘルプ > アップデートを確認 と スキンについて が機能しないのを修正 (Rainmeter 5.x) 
 * 2026-07-10  
