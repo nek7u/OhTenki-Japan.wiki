@@ -249,6 +249,37 @@ Rainmeter付属のプラグイン|`C:\Program Files\Rainmeter\Plugins`
 
 <p><br></p>
 
+**Q. スキンのメニューで日本語が表示されません。**  
+**A.** スキンの保存先パスにマルチバイト文字が含まれるとスキンが正しく動作しません。  
+Rainmeter 4.5 以前を使っている場合はタスクトレイの Rainmeter アイコンを右クリックし、詳細 > バージョン タブを表示し、 *SkinPath* 行を確認してください。  
+
+<details><summary>画像</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/faq/rainmeter45_about.png) 
+
+</details>
+
+`C:\Users\%UserName%\OneDrive\ドキュメント\Rainmeter\Skins` などの場合は保存先を変更することを検討してください。 
+
+> 1. `C:\Users\%UserName%\OneDrive\ドキュメント\Rainmeter\Skins`を`C:\Users\%UserName%\Documents\Rainmeter\Skins`にコピー  
+> 2. **Rainmeterの管理**ウィンドウを開き、下部の**設定を編集**ボタンから設定ファイルを開き、**SkinPath**行を追加する
+> `%UserName%` は Windows のユーザー名に置き換える  
+> ```ini
+> [Rainmeter]
+> Logging=0
+> Language=1041
+> DisableAutoUpdate=1
+> DisableVersionCheck=1
+> Debug=0
+> SkinPath=C:\Users\%UserName%\Documents\Rainmeter\Skins
+> ```
+> 3. ファイルを上書き保存し、Rainmeterを再起動する  
+>
+> See also: [SkinPath](https://docs.rainmeter.net/manual/settings/rainmeter-section/#SkinPath), [OneDrive and Rainmeter](https://forum.rainmeter.net/viewtopic.php?t=45038)
+
+
+<p><br></p>
+
 **Q. お天気ビューアーに画像が反映されません**  
 **A.** お天気ビューアーの画像は15分毎（初期設定）にダウンロードしたものをデスクトップに表示しています。選択した画像は次回ダウンロード時に反映されますが、すぐに表示したい場合はスキンを右クリックしメニューから**スキンを再読み込み**を左クリックしてください。  
 
