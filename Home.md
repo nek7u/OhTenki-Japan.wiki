@@ -36,6 +36,11 @@ SHA256 `1633c239e0d4ab065ac4420f97b03d6a22780face5f2820969bb5f8a67b9e710`
 
 <p><br></p>
 
+> [!TIP]
+> 日本語が表示されない場合は[トラブルシューティング](https://github.com/nek7u/OhTenki-Japan/wiki/FAQ#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)を参照してください。  
+
+<p><br></p>
+
 > [!NOTE]
 > インストール後にやること  
 > 1. [地点の登録](https://github.com/nek7u/OhTenki-Japan/wiki/HowTo#%E8%A8%AD%E5%AE%9A)  
