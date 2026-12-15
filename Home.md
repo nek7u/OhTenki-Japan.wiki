@@ -31,8 +31,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ## ダウンロード
 
-📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.27 MB, GitHub.com)  
-SHA256 `1633c239e0d4ab065ac4420f97b03d6a22780face5f2820969bb5f8a67b9e710`  
+📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.26 MB, GitHub.com)  
+SHA256 `3998e909dc899fb06e023e935961c891f9267884dc176f744deae6681df8221a`  
 
 <p><br></p>
 
@@ -78,18 +78,20 @@ SHA256 `1633c239e0d4ab065ac4420f97b03d6a22780face5f2820969bb5f8a67b9e710`
 <p align="right"><a href="#"><img src="https://raw.githubusercontent.com/nek7u/OhTenki-Japan/main/wiki/images/misc/arrow_up.svg" width="48" /></a></p>
 
 ## 更新履歴  
-* 2026-09-24 (YYYY-MM-DD)  
+* 2026-12-16 (YYYY-MM-DD)  
+  * アイコン: Now のメニューを修正
+* 2026-09-24  
   * アイコン: メニュー > tenki.jp を追加  
-* 2026-09-16  
-  * アイコン: 日付や時刻、アイコン、気温...を メニュー > ラベル > に移動
-  * Font Selector, Color Tool, Slider を更新
-  * コンテキスト メニュー用のコードを書き換え 
 
 
 <details><summary>more...</summary>
 
 <br>
 
+* 2026-09-16  
+  * アイコン: 日付や時刻、アイコン、気温...を メニュー > ラベル > に移動
+  * Font Selector, Color Tool, Slider を更新
+  * コンテキスト メニュー用のコードを書き換え 
 * 2026-08-14  
   * アイコン: ツールチップの日付が正しく表示されない問題を修正 (Rainmeter 5.x)  
   * コンテキスト メニュー > 設定 > スキンをデバッグ (Rainmeter 5.x) 
