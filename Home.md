@@ -32,7 +32,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ## ダウンロード
 
 📦 [OhTenki-Japan.rmskin](https://github.com/nek7u/OhTenki-Japan/releases/latest/download/OhTenki-Japan.rmskin) (2.26 MB, GitHub.com)  
-SHA256 `3998e909dc899fb06e023e935961c891f9267884dc176f744deae6681df8221a`  
+SHA256 `43190d82c2fd67d45f29c35c8db9acee5e116a1b1f63674d2613de0d92eb2724`  
 
 <p><br></p>
 
